@@ -1,0 +1,37 @@
+/* Cores dos tipos */
+.type-fire    { background-color: #EE8130; }
+.type-water   { background-color: #6390F0; }
+.type-grass   { background-color: #7AC74C; }
+.type-electric{ background-color: #F7D02C; color: #000; }
+.type-ice     { background-color: #96D9D6; color: #000; }
+.type-normal  { background-color: #A8A77A; }
+.type-fighting{ background-color: #C22E28; }
+.type-poison  { background-color: #A33EA1; }
+.type-ground  { background-color: #E2BF65; color: #000; }
+.type-flying  { background-color: #A98FF3; }
+.type-psychic { background-color: #F95587; }
+.type-bug     { background-color: #A6B91A; }
+.type-rock    { background-color: #B6A136; }
+.type-ghost   { background-color: #735797; }
+.type-dragon  { background-color: #6F35FC; }
+.type-dark    { background-color: #705746; }
+.type-steel   { background-color: #B7B7CE; color: #000; }
+.type-fairy   { background-color: #D685AD; }
+
+/* Cards da lista */
+.poke-card {
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.poke-card:hover {
+    transform: scale(1.05);
+}
+
+#pokemon-card .progress {
+    background-color: rgba(255, 255, 255, 0.3);
+}
+
+#pokemon-card .progress-bar {
+    background-color: rgba(0, 0, 0, 0.7) !important;
+}
